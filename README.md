@@ -1,6 +1,5 @@
 # Project Name
-My Project
-
+Campaign Discount Service
 ## Full Name
 Tanatip Tangjitjaroen
 
